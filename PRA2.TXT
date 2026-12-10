@@ -1,0 +1,14 @@
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+ int sensor1, sensor2, sum;
+ clrscr();
+ printf("Enter Sensor 1 Value:");
+ scanf("%d", &sensor1);
+ printf("Enter Sensor 2 Value:");
+ scanf("%d", &sensor2);
+ sum = sensor1 + sensor2;
+ printf("Sum of Sensor Values:%d", sum);
+ getch();
+}

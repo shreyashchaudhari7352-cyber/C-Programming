@@ -1,0 +1,12 @@
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+ char name[70];
+ clrscr();
+ printf("Enter your name:");
+ scanf("%s", name);
+ printf("Hello! %s", name);
+ printf("\n Welcome to Robotics Automation %s", name);
+ getch();
+}
